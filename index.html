@@ -1,245 +1,355 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Jeross Aballe</title>
-        <link rel="stylesheet" href="index.css">
-    </head>
-    <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeross Aballe</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
 
-        <nav>
-            <div class="logo">JA</div>
-            <div class="links">
+    <nav id="navbar">
+        <div class="navinner">
+            <div class="navlinks">
                 <a href="#about">About</a>
                 <a href="#education">Education</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
-                <a href="#contact">Socials</a>
+                <a href="#contact">Contact</a>
             </div>
-        </nav>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobilemenu" id="mobilemenu">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
 
-        <section id="home">
+    <section id="home">
+        <div class="homebg">
+            <div class="blob blob1"></div>
+            <div class="blob blob2"></div>
+            <div class="blob blob3"></div>
+        </div>
+        <div class="homeinner">
             <div class="intro">
-                <h1>Hello!<br>I'm Jeross.</h1>
-                <p>I'm an IT Student at Ateneo de Davao University.</p>
-                
+                <div class="badge">
+                    <span class="dot"></span>
+                    Available for opportunities
+                </div>
+                <h1>Hello!<br><span class="accent">I'm Jeross.</span></h1>
+                <p>Crafting digital experiences through code and design.</p>
                 <div class="stats">
                     <div class="statitem">
-                        <span class="statnum">4</span>
+                        <span class="statnum">5</span>
                         <span class="statlabel">Projects</span>
                     </div>
                     <div class="statitem">
                         <span class="statnum">2+</span>
-                        <span class="statlabel">Years Learning</span>
+                        <span class="statlabel">Years</span>
                     </div>
                     <div class="statitem">
                         <span class="statnum">7+</span>
                         <span class="statlabel">Technologies</span>
                     </div>
                 </div>
-
-                <div class="availability">
-                    <span class="dot"></span>
-                    <span>Available for opportunities</span>
+                <div class="homebtns">
+                    <a href="#projects" class="btnprimary">View Projects</a>
+                    <a href="#contact" class="btnsecondary">Get in touch</a>
                 </div>
             </div>
             <div class="photo">
-                <img src="images/Aballe_Pic.jpg">
-            </div>
-            
-            
-        </section>
-
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I'm an IT student at Ateneo de Davao University with skills in web development, UI/UX design, and database management.</p>
-            
-            <div class="interests">
-                <span>Management</span>
-                <span>Web Development</span>
-                <span>Business</span>
-                <span>Music</span>
-                <span>Gaming</span>
-                <span>Finance</span>
-            </div>
-        </section>
-
-        <section id="education">
-            <h2>Education</h2>
-            <div class="edulist">
-
-                <div class="eduitem">
-                    <img src="images/Ateneo_Logo.png" alt="Ateneo Logo" class="edulogo">
-                    <div class="eduinfo">
-                        <h3>Ateneo de Davao University</h3>
-                        <p class="degree">Bachelor of Science in Information Technology</p>
-                        <p class="edudate">Aug 2024 - Present · Davao City, Philippines</p>
-                        <div class="coursework">
-                            <p>Relevant Coursework</p>
-                            <ul>
-                                <li>UI/UX Design</li>
-                                <li>Software Engineering</li>
-                                <li>Web Application Development</li>
-                                <li>Database Management Systems</li>
-                                <li>Data Entry & Data Organization</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <span class="eduyear">2024 — Now</span>
+                <div class="photoframe">
+                    <img src="images/Aballe_Pic.jpg" alt="Jeross Aballe">
                 </div>
-
-                <div class="eduitem">
-                    <img src="images/Mapua_Logo.png" alt="Mapua Logo" class="edulogo">
-                    <div class="eduinfo">
-                        <h3>Mapua Malayan Colleges Mindanao</h3>
-                        <p class="degree">Senior High School, STEM Strand</p>
-                        <p class="edudate">Aug 2022 - Jun 2024 · Davao City, Philippines</p>
-                    </div>
-                    <span class="eduyear">2022 — 2024</span>
-                </div>
-
+                <div class="photodeco"></div>
             </div>
-        </section>
+        </div>
+        <div class="scrollhint">
+            <span>Scroll</span>
+            <div class="scrollline"></div>
+        </div>
+    </section>
 
-        <section id="skills">
-            <h2>Skills</h2>
-            <div class="skillwrap">
+    <section id="about">
+        <div class="sectionlabel">About Me</div>
+        <div class="aboutinner">
+            <div class="abouttext">
+                <h2>Turning ideas into<br><em>real digital things.</em></h2>
+                <p>I'm a Sophomore Information Technology student at Ateneo de Davao University with a passion for web development, UI/UX design, and database management. 
+                    I focus on making practical websites and apps for the fields I care about most, especially business, finance, and management.
+                    Most of my recent projects come directly from these interests. 
+                    I've recently coded a financial tracking app, set up retail databases, and built a student evaluation system using Python. 
+                    I learn from doing a bit of everything, from designing the UI in Figma to structuring the database.
+                </p>
+            </div>
+            <div class="aboutright">
+                <p class="aboutlocation">📍 Davao City, Philippines</p>
+                <div class="interests">
+                    <span>Management</span>
+                    <span>Web Development</span>
+                    <span>Business</span>
+                    <span>Gaming</span>
+                    <span>Finance</span>
+                    <span>Aviation</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="skillgroup">
-                    <h3>Languages</h3>
-                    <ul class="skilllist">
-                        <li class="skillitem">
-                            <img src="images/HTMLCSS_Logo.png">
-                            <span>HTML/CSS</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/JS_Logo.png" alt="JavaScript">
-                            <span>JavaScript</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/MYSQL_Logo.png" alt="SQL">
-                            <span>SQL</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/PYTHON_Logo.png" alt="Python">
-                            <span>Python</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/JAVA_Logo.png" alt="Java">
-                            <span>Java</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/C++_LOGO.png" alt="C++">
-                            <span>C++</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/CSHARP_Logo.png" alt="C#">
-                            <span>C#</span>
-                        </li>
+    <section id="education">
+        <div class="sectionlabel">Education</div>
+        <h2 class="sectiontitle">Where I learned.</h2>
+        <div class="edulist">
+
+            <div class="eduitem">
+                <img src="images/Ateneo_Logo.png" alt="Ateneo Logo" class="edulogo">
+                <div class="eduinfo">
+                    <h3>Ateneo de Davao University</h3>
+                    <p class="degree">Bachelor of Science in Information Technology</p>
+                    <p class="edudate">Aug 2024 - Present · Davao City, Philippines</p>
+                    <div class="coursework">
+                        <ul>
+                            <li>UI/UX Design</li>
+                            <li>Software Engineering</li>
+                            <li>Web Application Development</li>
+                            <li>Database Management Systems</li>
+                            <li>Data Entry & Data Organization</li>
+                            <li>Machine Learning</li>
+                        </ul>
+                    </div>
+                </div>
+                <span class="eduyear">2024 — Now</span>
+            </div>
+
+            <div class="eduitem">
+                <img src="images/Mapua_Logo.png" alt="Mapua Logo" class="edulogo">
+                <div class="eduinfo">
+                    <h3>Mapua Malayan Colleges Mindanao</h3>
+                    <p class="degree">Senior High School, STEM Strand</p>
+                    <p class="edudate">Aug 2022 - Jun 2024 · Davao City, Philippines</p>
+                </div>
+                <span class="eduyear">2022 — 2024</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="sectionlabel">Skills</div>
+        <h2 class="sectiontitle">What I work with.</h2>
+        <div class="skillwrap">
+
+            <div class="skillgroup">
+                <h3>Languages</h3>
+                <ul class="skilllist">
+                    <li class="skillitem">
+                        <img src="images/HTMLCSS_Logo.png" alt="HTML/CSS">
+                        <span>HTML/CSS</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/JS_Logo.png" alt="JavaScript">
+                        <span>JavaScript</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/MYSQL_Logo.png" alt="SQL">
+                        <span>SQL</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/PYTHON_Logo.png" alt="Python">
+                        <span>Python</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/JAVA_Logo.png" alt="Java">
+                        <span>Java</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/C++_LOGO.png" alt="C++">
+                        <span>C++</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/CSHARP_Logo.png" alt="C#">
+                        <span>C#</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="skillgroup">
+                <h3>Tools & Technologies</h3>
+                <ul class="skilllist">
+                    <li class="skillitem">
+                        <img src="images/VSCODE_Logo.png" alt="VS Code">
+                        <span>VS Code</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/FIGMA_Logo.png" alt="Figma">
+                        <span>Figma</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/CANVA_Logo.png" alt="Canva">
+                        <span>Canva</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/GITHUB_Logo.png" alt="GitHub">
+                        <span>GitHub</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/EXCEL_Logo.png" alt="Excel">
+                        <span>Excel</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/POWERBI_Logo.png" alt="Power BI">
+                        <span>Power BI</span>
+                    </li>
+                    <li class="skillitem">
+                        <img src="images/VISUALSTUDIO_Logo.png" alt="Visual Studio">
+                        <span>Visual Studio</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="sectionlabel">Projects</div>
+        <h2 class="sectiontitle">What I've built.</h2>
+        <div class="timeline">
+
+            <div class="titem">
+                <div class="tyear">Mar 2026</div>
+                <div class="tdot"></div>
+                <div class="tcard">
+                    <span class="ttag">Python · MySQL · Machine Learning</span>
+                    <h3>University Enrollment & Evaluation System</h3>
+                    <ul>
+                        <li>Developed a comprehensive web-based academic management system using Python CGI and MySQL, featuring secure role-based access control, file-based session management, and dynamic database user provisioning.</li>
+                        <li>Integrated Natural Language Processing (NLP) via Hugging Face transformers to perform automated sentiment analysis on student evaluations, dynamically categorizing feedback into key institutional areas like Instruction and Facilities.</li>
+                        <li>Engineered a secure grading module allowing faculty to encode grades, coupled with an automated reporting feature that dynamically generates and downloads official student grade sheets as PDF documents.</li>
                     </ul>
                 </div>
+            </div>
 
-                <div class="skillgroup">
-                    <h3>Tools & Technologies</h3>
-                    <ul class="skilllist">
-                        <li class="skillitem">
-                            <img src="images/VSCODE_Logo.png" alt="VS Code">
-                            <span>VS Code</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/FIGMA_Logo.png" alt="Figma">
-                            <span>Figma</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/CANVA_Logo.png" alt="Canva">
-                            <span>Canva</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/GITHUB_Logo.png" alt="GitHub">
-                            <span>GitHub</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/EXCEL_Logo.png" alt="Excel">
-                            <span>Excel</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/POWERBI_Logo.png" alt="Power BI">
-                            <span>Power BI</span>
-                        </li>
-                        <li class="skillitem">
-                            <img src="images/VISUALSTUDIO_Logo.png" alt="Visual Studio">
-                            <span>Visual Studio</span>
-                        </li>
+            <div class="titem">
+                <div class="tyear">Nov 2025</div>
+                <div class="tdot"></div>
+                <div class="tcard">
+                    <span class="ttag">HTML · CSS · JavaScript</span>
+                    <h3>Cash WiseTracker</h3>
+                    <ul>
+                        <li>Developed a responsive personal finance web application using HTML, CSS, and JavaScript, enabling users to manage transactions and view real-time balance updates, improving personal finance visibility.</li>
+                        <li>Boosted user engagement by implementing a dynamic dark/light mode toggle, enhancing accessibility and customizability across all application pages.</li>
+                        <li>Managed structured data entry, updates, and record organization to ensure accuracy and easy retrieval of information by building core CRUD (Create, Read, Update, Delete) functionality, allowing instant addition, editing, and deletion of financial entries.</li>
                     </ul>
                 </div>
-
             </div>
-        </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="timeline">
-
-                <div class="titem">
-                    <div class="tyear">Nov 2025</div>
-                    <div class="tdot"></div>
-                    <div class="tcard">
-                        <span class="ttag">HTML · CSS · JavaScript</span>
-                        <img src="" alt="Cash WiseTracker">
-                        <h3>Cash WiseTracker</h3>
-                        <p>A responsive personal finance web app with real-time balance updates and dark/light mode toggle.</p>
-                        <a href="#" class="tbtn">View project ↗</a>
-                    </div>
+            <div class="titem">
+                <div class="tyear">Nov 2025</div>
+                <div class="tdot"></div>
+                <div class="tcard">
+                    <span class="ttag">MySQL</span>
+                    <h3>POS Sales Database System</h3>
+                    <ul>
+                        <li>Designed and implemented a relational MySQL database to model a Point-of-Sale system, structuring inventory and sales data through an Entity-Relationship Diagram (ERD).</li>
+                        <li>Automated business reporting by developing parameterized Stored Procedures and Views, enabling dynamic sales and inventory analysis.</li>
+                        <li>Managed the full database lifecycle from schema creation and data population to backup, ensuring data integrity for business operations.</li>
+                    </ul>
                 </div>
-
-                <div class="titem">
-                    <div class="tyear">Nov 2025</div>
-                    <div class="tdot"></div>
-                    <div class="tcard">
-                        <span class="ttag">SQL</span>
-                        <img src="" alt="POS System">
-                        <h3>POS Sales Database</h3>
-                        <p>A relational MySQL database for a Point-of-Sale system with stored procedures and automated reporting.</p>
-                        <a href="#" class="tbtn">View project ↗</a>
-                    </div>
-                </div>
-
-                <div class="titem">
-                    <div class="tyear">Jul 2025</div>
-                    <div class="tdot"></div>
-                    <div class="tcard">
-                        <span class="ttag">Figma</span>
-                        <img src="" alt="SebCash">
-                        <h3>SebCash</h3>
-                        <p>An interactive UI/UX prototype for a financial tracking app with a cohesive design system.</p>
-                        <a href="#" class="tbtn">View project ↗</a>
-                    </div>
-                </div>
-
-                <div class="titem">
-                    <div class="tyear">Dec 2024</div>
-                    <div class="tdot"></div>
-                    <div class="tcard">
-                        <span class="ttag">C++</span>
-                        <img src="" alt="Commuter App">
-                        <h3>Davao Commuter's App</h3>
-                        <p>A console app simulating a city commuter system with fare calculation and student/senior discounts.</p>
-                        <a href="#" class="tbtn">View project ↗</a>
-                    </div>
-                </div>
-
             </div>
-        </section>
 
-        <section id="contact">
-            <h2>Socials</h2>
-            <p>Let's connect and build something great.</p>
-            <div class="links">
-                <a href="https://github.com/">GitHub <span>↗</span></a>
-                <a href="https://facebook.com/">Facebook <span>↗</span></a>
-                <a href="https://linkedin.com/in/jaballe">LinkedIn <span>↗</span></a>
-                <a href="mailto:jerossaballe5@gmail.com">Gmail <span>↗</span></a>
+            <div class="titem">
+                <div class="tyear">Jul 2025</div>
+                <div class="tdot"></div>
+                <div class="tcard">
+                    <span class="ttag">Figma</span>
+                    <h3>SebCash</h3>
+                    <ul>
+                        <li>Designed an interactive UI/UX prototype for a financial tracking app, mapping key user flows from onboarding to expense logging.</li>
+                        <li>Established a cohesive visual design system with consistent typography and a color palette to create an intuitive and aesthetically pleasing user interface.</li>
+                        <li>Structured the application layout to prioritize user-friendly navigation and a clear information hierarchy for budgeting and expense management.</li>
+                    </ul>
+                </div>
             </div>
-        </section>
 
-    </body>
+            <div class="titem">
+                <div class="tyear">Dec 2024</div>
+                <div class="tdot"></div>
+                <div class="tcard">
+                    <span class="ttag">C++</span>
+                    <h3>Davao Commuter's App</h3>
+                    <ul>
+                        <li>Developed a console application to simulate a city commuter system, enabling users to select routes and view stops with an interactive menu.</li>
+                        <li>Automated fare calculation by implementing a distance-based algorithm that applies a 20% discount for students and seniors, ensuring accurate pricing.</li>
+                        <li>Enhanced user experience with input validation and recursive menu functionality, providing clear trip details including distance and final fare.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contactinner">
+            <div class="sectionlabel">Contact</div>
+            <h2 class="contacttitle">Let's build<br>something <em>great.</em></h2>
+            <p class="contactsub">Open to collaborations, opportunities, and conversations.</p>
+            <div class="contactlinks">
+                <a href="mailto:jerossaballe5@gmail.com">Gmail</a>
+                <a href="https://github.com/russyxa" target="_blank">GitHub</a>
+                <a href="https://facebook.com/thisisjeross" target="_blank">Facebook</a>
+                <a href="https://linkedin.com/in/jaballe" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footerinner">
+            <p>&copy; 2025 Jeross Aballe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        const hamburger = document.getElementById('hamburger');
+        const mobilemenu = document.getElementById('mobilemenu');
+        hamburger.addEventListener('click', () => {
+            mobilemenu.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
+
+        document.querySelectorAll('#mobilemenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobilemenu.classList.remove('open');
+                hamburger.classList.remove('active');
+            });
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) e.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section, .tcard, .eduitem, .skillitem').forEach(el => {
+            el.classList.add('fadein');
+            observer.observe(el);
+        });
+    </script>
+
+</body>
 </html>
